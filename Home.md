@@ -1,5 +1,9 @@
-## LinkedSensorData queries from SRBench for sparql2sql
+# sparql2sql
 
-These queries are adapted from [SRBench](http://www.w3.org/wiki/SRBench).
+sparql2sql is a modern SPARQL-to-SQL engine that focuses on metadata abstraction to produce Linked Data just-in-time.
 
-Data is from [LinkedSensorData](http://wiki.knoesis.org/index.php/LinkedSensorData).
+* [Downloads](https://github.com/eugenesiow/sparql2sql/releases)
+* [Benchmarks](https://github.com/eugenesiow/sparql2sql/wiki/Benchmarks)
+
+## Reference
+* [S2SML](https://github.com/eugenesiow/sparql2sql/wiki/S2SML)
