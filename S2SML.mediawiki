@@ -8,6 +8,41 @@ S2SML is a mapping language for mapping relational stores to Linked Data for the
 * Abstract metadata and provides constructs to collapse intermediate nodes
 * Read and stored in existing RDF stores and executed on by existing SPARQL engines for BGP resolution
 
+== Structure ==
+S2SML mappings are written in pure RDF and consist of a set of quad tuples of the form (s,p,o,c) where:
+* s is the subject,
+* p is the predicate,
+* o is the object,
+* and c is the context
+
+Each subject, predicate, object and context in a tuple can be one of a few  [[#Types of Nodes]].
+* A subject might be an IRI, IRI Map, Blank Node or Faux Node
+* A predicate is an IRI
+* A object might be an IRI, IRI Map, Blank Node, Faux Node, Literal or Literal Map
+* A context is an IRI
+
+=== Types of Nodes ===
+
+==== IRI ====
+An Internationalized Resource Identifier (IRI) node is unicode string that:
+* does not contain any control characters ( #x00 - #x1F, #x7F-#x9F)
+* and would produce a valid URI character sequence (per RFC2396 [URI], sections 2.1) representing an absolute URI with optional fragment identifier when subjected to the encoding described below.
+An example is: <pre><http://knoesis.wright.edu/ssw/ont/weather.owl#degrees></pre>
+
+==== Blank Node ====
+
+An example is: <pre>_:bNodeId</pre>
+
+==== Literal ====
+An example is: <pre>"-111.88222"ˆˆ<xsd:float></pre>
+
+==== IRI Map ====
+An example is: <pre><http://knoesis.wright.edu/ssw/{sensors.sensorName}></pre>
+==== Literal Map ====
+An example is: <pre>"readings.temperature"ˆˆ<s2s:literalMap></pre>
+==== Faux Node ====
+An example is: <pre><http://knoesis.wright.edu/ssw/obs/{readings.uuid}></pre>
+
 == Example ==
 
 This is a sample S2SML mapping:
