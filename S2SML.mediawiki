@@ -24,7 +24,7 @@ Each subject, predicate, object and context in a tuple can be one of a few  [[#T
 === Types of Nodes ===
 
 ==== IRI ====
-An Internationalized Resource Identifier (IRI) node is unicode string that:
+An Internationalized Resource Identifier (IRI) node is a unicode string that:
 * does not contain any control characters ( #x00 - #x1F, #x7F-#x9F)
 * and would produce a valid [http://www.isi.edu/in-notes/rfc2396.txt URI] character sequence representing an absolute URI with optional fragment identifier when subjected to the encoding described below.
 An example is: <pre><http://knoesis.wright.edu/ssw/ont/weather.owl#degrees></pre>
@@ -44,10 +44,22 @@ e.g. bNodeId = 61487f30-bf79-4d74-b52c-6ed96e74cb43</pre>
 An example is: <pre>"-111.88222"ˆˆ<xsd:float></pre>
 
 ==== IRI Map ====
+
+A IRI map node is a unicode string made up of multiple components, these components include IRI string parts and reference bindings to columns of a logical table. Reference bindings to columns of logical tables are specified by enclosing them in curly braces (“{” and “}”). The enclosed string, called a reference binding, should refer to the logical table name and column name separated by a dot character ("."). The following syntax rules apply to valid string templates:
+
+* Pairs of unescaped curly braces must enclose valid logical table names and column names separated by a dot.
+* Curly braces that do not enclose column names must be escaped by a backslash character (“\”). This also applies to curly braces within column names.
+* Backslash characters (“\”) must be escaped by preceding them with another backslash character, yielding “\\”. This also applies to backslashes within column names.
+* There should be at least one pair of unescaped curly braces e.g. the cardinality of the set of reference bindings should be more than or equals to 1.
+
 An example is: <pre><http://knoesis.wright.edu/ssw/{sensors.sensorName}></pre>
 ==== Literal Map ====
+A Literal map node is a unicode string within a [https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#dfn-typed-literal typed] containing a reference binding to a column of a logical table. The enclosed string, called a reference binding, should refer to the logical table name and column name separated by a dot character ("."). The typed literal has a specific datatype IRI http://iot.soton.ac.uk/s2s/s2sml#literalMap. 
+
 An example is: <pre>"readings.temperature"ˆˆ<s2s:literalMap></pre>
 ==== Faux Node ====
+A Faux node is similar to an IRI Map, however, instead of containing a reference binding to an existing column within a logical table, it contains a promise to create a uniquely identifiable column within the logical table if necessary. A Faux node is a unicode string made up of IRI string parts and a promise. Promises are specified by enclosing them in curly braces (“{” and “}”). The enclosed string, called a promise, should refer to the logical table name and the keyword "uuid" separated by a dot character (".").
+
 An example is: <pre><http://knoesis.wright.edu/ssw/obs/{readings.uuid}></pre>
 
 == Example ==
