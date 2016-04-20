@@ -26,14 +26,21 @@ Each subject, predicate, object and context in a tuple can be one of a few  [[#T
 ==== IRI ====
 An Internationalized Resource Identifier (IRI) node is unicode string that:
 * does not contain any control characters ( #x00 - #x1F, #x7F-#x9F)
-* and would produce a valid URI character sequence (per RFC2396 [URI], sections 2.1) representing an absolute URI with optional fragment identifier when subjected to the encoding described below.
+* and would produce a valid [http://www.isi.edu/in-notes/rfc2396.txt URI] character sequence representing an absolute URI with optional fragment identifier when subjected to the encoding described below.
 An example is: <pre><http://knoesis.wright.edu/ssw/ont/weather.owl#degrees></pre>
 
 ==== Blank Node ====
 
-An example is: <pre>_:bNodeId</pre>
+The blank nodes in an RDF graph are drawn from an infinite set which are pairwise disjoint from the set of all RDF URI references and the set of all literals. In S2SML, blank nodes are assigned a [https://www.ietf.org/rfc/rfc4122.txt UUID] as a bNodeId (these are "practically unique"). Given two blank nodes, it is possible to determine whether or not they are the same by comparing their bNodeId.
+
+An example is: 
+<pre>
+_:bNodeId
+e.g. bNodeId = 61487f30-bf79-4d74-b52c-6ed96e74cb43</pre>
 
 ==== Literal ====
+
+[https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Literals Literals] are used to identify values such as strings,numbers and dates by means of a lexical representation. A literal might be [https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#dfn-plain-literal plain] or [https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#dfn-typed-literal typed], with the typed literal containing an additional datatype IRI.
 An example is: <pre>"-111.88222"ˆˆ<xsd:float></pre>
 
 ==== IRI Map ====
