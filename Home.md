@@ -11,6 +11,9 @@ sparql2sql is a modern SPARQL-to-SQL engine that focuses on metadata abstraction
       * [ontop](https://github.com/eugenesiow/lsd-ETL/wiki/ontop)
       * [morph](https://github.com/eugenesiow/lsd-ETL/wiki/morph)
     * [Smart Home Analytics Benchmark](https://github.com/eugenesiow/ldanalytics-PiSmartHome/wiki)
+    * Streaming SRBench
+      * [sparql2stream](https://github.com/eugenesiow/sparql2stream)
+      * [CQELS](https://github.com/eugenesiow/cqels)
 
 ## Reference
 * [S2SML](https://github.com/eugenesiow/sparql2sql/wiki/S2SML)
