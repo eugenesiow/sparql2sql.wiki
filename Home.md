@@ -17,6 +17,7 @@ sparql2sql is a modern SPARQL-to-SQL engine that focuses on metadata abstraction
 
 ## Reference
 * [S2SML](https://github.com/eugenesiow/sparql2sql/wiki/S2SML)
+* [SWIBRE (SWappable Interface for BGP Resolution Engine)](https://github.com/eugenesiow/sparql2sql/wiki/SWIBRE)
 
 ## Using sparql2sql in Practice
 
