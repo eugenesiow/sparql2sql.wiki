@@ -12,3 +12,4 @@
       * [CQELS](https://github.com/eugenesiow/cqels)
 * Reference
     * [S2SML](https://github.com/eugenesiow/sparql2sql/wiki/S2SML)
+    * [SWIBRE](https://github.com/eugenesiow/sparql2sql/wiki/SWIBRE)
