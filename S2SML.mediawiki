@@ -83,3 +83,5 @@ _:1d <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.oclc.org/NET
 _:1e <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.oclc.org/NET/iot#ExternalTemperatureValue>.
 	_:1e <http://purl.oclc.org/NET/iot#hasQuantityValue> "environment.outsideTemp".
 </pre>
+
+[[https://cloud.githubusercontent.com/assets/9078335/14705403/35dd9ff2-07b1-11e6-9779-2e18483965ba.png|thumb|Example rendered as graph]]
