@@ -85,3 +85,13 @@ _:1e <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.oclc.org/NET
 </pre>
 
 <a href="https://cloud.githubusercontent.com/assets/9078335/14705403/35dd9ff2-07b1-11e6-9779-2e18483965ba.png"><img src="https://cloud.githubusercontent.com/assets/9078335/14705403/35dd9ff2-07b1-11e6-9779-2e18483965ba.png" alt="Example smarthome S2SML mapping as graph"/></a>
+
+== Data Ontology Modelling ==
+
+S2SML is designed primarily to support modelling ontologies that represent data. An example is a sensor ontology which represents:
+* Device Metadata (e.g. sensor device location, sensor specifications)
+* Observation Metadata (e.g. units of measure for the observation)
+* Observation Data (e.g. value of measurement)
+
+==== Ephemeral VS Faux Nodes ====
+In S2SML, identifier nodes can be modelled using either as ephemeral nodes, which are represented as blank nodes, or faux nodes, which are nodes that contain a promise to materialise identifier values if called upon as part of query projections.
