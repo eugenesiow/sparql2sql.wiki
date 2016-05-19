@@ -13,4 +13,4 @@ Data is from [LinkedSensorData](http://wiki.knoesis.org/index.php/LinkedSensorDa
 * [Q07 Detect stations that are recently broken](https://github.com/eugenesiow/sparql2sql/wiki/Q07)
 * [Q08 Get the daily minimal and maximal air temperature observed by the sensor at a given location](https://github.com/eugenesiow/sparql2sql/wiki/Q08)
 * [Q09 Get the daily average wind force and direction observed by the sensor at a given location](https://github.com/eugenesiow/sparql2sql/wiki/Q09)
-* [Q10 Get the locations where a heavy snowfall has been observed in the last day](https://github.com/eugenesiow/sparql2sql/wiki/Q010)
+* [Q10 Get the locations where a heavy snowfall has been observed in the last day](https://github.com/eugenesiow/sparql2sql/wiki/Q10)
