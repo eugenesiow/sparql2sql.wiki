@@ -6,6 +6,8 @@ sparql2sql is a modern SPARQL-to-SQL engine that focuses on metadata abstraction
 * [Benchmarks](https://github.com/eugenesiow/sparql2sql/wiki/Benchmarks)
     * [SRBench](https://github.com/eugenesiow/sparql2sql/wiki/SRBench)
       * [sparql2sql (H2)](https://github.com/eugenesiow/lsd-ETL/wiki/H2)
+      * [sparql2sql (PG/cstore_fdw)](https://github.com/eugenesiow/lsd-ETL/wiki/Postgres)
+      * [sparql2sql (MonetDB)](https://github.com/eugenesiow/lsd-ETL/wiki/MonetDB)
       * [GraphDB (OWLIM)](https://github.com/eugenesiow/lsd-ETL/wiki/GraphDB)
       * [Jena Tuple Database (TDB)](https://github.com/eugenesiow/lsd-ETL/wiki/TDB)
       * [ontop](https://github.com/eugenesiow/lsd-ETL/wiki/ontop)
