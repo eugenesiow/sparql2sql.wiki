@@ -12,6 +12,7 @@
     * Streaming
       * [sparql2stream](https://github.com/eugenesiow/sparql2stream)
       * [CQELS](https://github.com/eugenesiow/cqels)
+      * [CityBench](https://github.com/eugenesiow/sparql2sql/wiki/CityBench)
 * Reference
     * [S2SML](https://github.com/eugenesiow/sparql2sql/wiki/S2SML)
     * [SWIBRE](https://github.com/eugenesiow/sparql2sql/wiki/SWIBRE)
